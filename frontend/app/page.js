@@ -1,7 +1,6 @@
 import EditorialHero from '@/components/EditorialHero';
 import ManifestoSection from '@/components/ManifestoSection';
 import SkillMatrix from '@/components/SkillMatrix';
-import TopicExplorer from '@/components/TopicExplorer';
 import FeaturedSpotlight from '@/components/FeaturedSpotlight';
 import CareerMilestones from '@/components/CareerMilestones';
 import LatestPosts from '@/components/LatestPosts';
@@ -23,9 +22,6 @@ export default function Home() {
 
       {/* 3. Installable Engineering Stacks (6-Card Competency Matrix) */}
       <SkillMatrix />
-
-      {/* 4. Problem-Solving Hub ("What do you want to solve?") */}
-      <TopicExplorer />
 
       {/* 5. Flagship Guide Spotlight (TMUX Guide Feature Card) */}
       <FeaturedSpotlight />
