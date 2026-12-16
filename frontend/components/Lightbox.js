@@ -75,7 +75,7 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
       role="dialog"
       aria-modal="true"
       aria-label={currentPhoto.title || 'Photo Lightbox'}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#1D1D20]/95 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#001514]/95 backdrop-blur-xl transition-opacity animate-in fade-in duration-200"
       onClick={onClose}
     >
       {/* Top Header Controls */}
@@ -84,10 +84,10 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center space-x-3">
-          <span className="px-3 py-1 rounded-full bg-storm-grey/20 border border-storm-grey/40 text-cv-light font-mono text-xs font-semibold">
+          <span className="px-3 py-1 rounded-full bg-[#001e1c] border border-[#FBFFFE]/15 text-[#FBFFFE] font-mono text-xs font-semibold">
             {currentIndex + 1} / {total}
           </span>
-          <span className="hidden sm:inline-block text-xs font-mono text-storm-grey">
+          <span className="hidden sm:inline-block text-xs font-mono text-[#FBFFFE]/60">
             [Esc to close &bull; &larr; &rarr; to navigate]
           </span>
         </div>
@@ -95,7 +95,7 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
         <button
           onClick={onClose}
           aria-label="Close lightbox"
-          className="p-2.5 rounded-full bg-white/10 hover:bg-cv-orange hover:text-white text-cv-light transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-cv-orange"
+          className="p-2.5 rounded-full bg-[#001e1c] hover:bg-[#E6AF2E] hover:text-[#001514] text-[#FBFFFE] border border-[#FBFFFE]/10 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#E6AF2E]"
         >
           <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -110,7 +110,7 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
           handlePrev();
         }}
         aria-label="Previous photo"
-        className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-black/40 hover:bg-cv-orange text-white backdrop-blur-md border border-white/10 hover:border-cv-orange transition-all duration-200 shadow-xl focus:outline-none"
+        className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-[#001e1c]/80 hover:bg-[#E6AF2E] text-[#FBFFFE] hover:text-[#001514] backdrop-blur-md border border-[#FBFFFE]/10 hover:border-[#E6AF2E] transition-all duration-200 shadow-xl focus:outline-none"
       >
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
@@ -124,7 +124,7 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
           handleNext();
         }}
         aria-label="Next photo"
-        className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-black/40 hover:bg-cv-orange text-white backdrop-blur-md border border-white/10 hover:border-cv-orange transition-all duration-200 shadow-xl focus:outline-none"
+        className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-[#001e1c]/80 hover:bg-[#E6AF2E] text-[#FBFFFE] hover:text-[#001514] backdrop-blur-md border border-[#FBFFFE]/10 hover:border-[#E6AF2E] transition-all duration-200 shadow-xl focus:outline-none"
       >
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" />
@@ -148,27 +148,27 @@ export default function Lightbox({ photos, currentIndex, onClose, onNavigate }) 
         </div>
 
         {/* Bottom Caption Overlay */}
-        <div className="w-full max-w-2xl mt-4 px-4 py-3 rounded-2xl bg-black/60 backdrop-blur-md border border-white/10 text-center">
+        <div className="w-full max-w-2xl mt-4 px-4 py-3 rounded-2xl bg-[#001e1c]/80 backdrop-blur-md border border-[#FBFFFE]/10 text-center">
           <div className="flex flex-wrap items-center justify-center gap-2 mb-1">
-            <h3 className="text-sm sm:text-base font-bold text-white tracking-tight">
+            <h3 className="text-sm sm:text-base font-bold text-[#FBFFFE] tracking-tight">
               {currentPhoto.title}
             </h3>
             {currentPhoto.location && (
               <>
-                <span className="text-storm-grey">&bull;</span>
-                <span className="text-xs text-cv-peach font-mono">
+                <span className="text-[#FBFFFE]/50">&bull;</span>
+                <span className="text-xs text-[#E6AF2E] font-mono">
                   {currentPhoto.location}
                 </span>
               </>
             )}
             {currentPhoto.year && (
-              <span className="text-xs text-storm-grey font-mono">
+              <span className="text-xs text-[#FBFFFE]/60 font-mono">
                 ({currentPhoto.year})
               </span>
             )}
           </div>
           {currentPhoto.description && (
-            <p className="text-xs text-cv-light/80 line-clamp-2">
+            <p className="text-xs text-[#FBFFFE]/80 line-clamp-2">
               {currentPhoto.description}
             </p>
           )}

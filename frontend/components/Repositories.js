@@ -41,10 +41,10 @@ const icons = {
 
 export default function Repositories({ repos }) {
   return (
-    <section className="w-full max-w-6xl mx-auto px-6 py-16 border-t border-black/10 dark:border-cv-dark/40">
-      <h2 className="text-2xl md:text-3xl font-bold text-cv-dark dark:text-white mb-8 text-center font-sans relative inline-block left-1/2 -translate-x-1/2">
+    <section className="w-full max-w-6xl mx-auto px-6 py-16 border-t border-[#FBFFFE]/10">
+      <h2 className="text-2xl md:text-3xl font-bold text-[#FBFFFE] mb-8 text-center font-sans relative inline-block left-1/2 -translate-x-1/2">
         Main Repositories
-        <span className="absolute -bottom-2 left-0 w-full h-1 bg-cv-orange rounded-full opacity-70"></span>
+        <span className="absolute -bottom-2 left-0 w-full h-1 bg-[#E6AF2E] rounded-full opacity-70"></span>
       </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -54,22 +54,22 @@ export default function Repositories({ repos }) {
             href={repo.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex flex-col bg-white dark:bg-cv-dark/30 rounded-xl p-6 shadow-md hover:shadow-xl border border-black/5 dark:border-white/10 hover:border-cv-orange/50 dark:hover:border-cv-orange/50 transition-all duration-300 transform hover:-translate-y-1"
+            className="group flex flex-col bg-[#001e1c] rounded-xl p-6 shadow-md hover:shadow-xl border border-[#FBFFFE]/10 hover:border-[#E6AF2E]/50 transition-all duration-300 transform hover:-translate-y-1"
           >
             <div className="flex items-center space-x-3 mb-4">
-              <div className="p-2 bg-cv-orange/10 text-cv-orange rounded-lg group-hover:scale-110 transition-transform duration-300">
+              <div className="p-2 bg-[#E6AF2E]/10 text-[#E6AF2E] rounded-lg group-hover:scale-110 transition-transform duration-300">
                 {icons[repo.icon] || icons.terminal}
               </div>
-              <h3 className="text-lg font-bold text-cv-dark dark:text-white group-hover:text-cv-orange transition-colors">
+              <h3 className="text-lg font-bold text-[#FBFFFE] group-hover:text-[#E6AF2E] transition-colors">
                 {repo.title}
               </h3>
             </div>
 
-            <p className="text-sm text-gray-600 dark:text-cv-light/80 leading-relaxed flex-grow">
+            <p className="text-sm text-[#FBFFFE]/80 leading-relaxed flex-grow">
               {repo.description}
             </p>
 
-            <div className="mt-6 flex items-center text-xs font-semibold text-cv-orange opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div className="mt-6 flex items-center text-xs font-semibold text-[#E6AF2E] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
               View Repository
               <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />

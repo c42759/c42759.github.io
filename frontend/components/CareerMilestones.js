@@ -31,20 +31,20 @@ const MILESTONES = [
 
 export default function CareerMilestones() {
   return (
-    <section className="w-full max-w-6xl mx-auto px-6 py-20 border-t border-black/10 dark:border-cv-dark/40">
+    <section className="w-full max-w-6xl mx-auto px-6 py-20 border-t border-[#FBFFFE]/10">
       {/* Enterprise Company Logos/Badges Strip (matches reference) */}
       <div className="text-center mb-16">
-        <p className="text-xs font-mono font-bold uppercase tracking-wider text-cv-dark/50 dark:text-cv-light/50 mb-6">
+        <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#FBFFFE]/50 mb-6">
           Architected &amp; Delivered Across Enterprise Environments
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8">
           {ENTERPRISES.map((ent, idx) => (
             <div
               key={idx}
-              className="px-5 py-2.5 rounded-xl bg-black/[0.03] dark:bg-[#1D1D20] border border-black/5 dark:border-cv-dark/50 text-cv-dark/80 dark:text-cv-light/80 font-bold text-sm tracking-tight flex flex-col items-center"
+              className="px-5 py-2.5 rounded-xl bg-[#001e1c] border border-[#FBFFFE]/10 text-[#FBFFFE]/80 font-bold text-sm tracking-tight flex flex-col items-center"
             >
               <span>{ent.name}</span>
-              <span className="text-[10px] font-normal text-cv-dark/50 dark:text-cv-light/50 font-mono mt-0.5">{ent.label}</span>
+              <span className="text-[10px] font-normal text-[#FBFFFE]/50 font-mono mt-0.5">{ent.label}</span>
             </div>
           ))}
         </div>
@@ -55,19 +55,19 @@ export default function CareerMilestones() {
         {MILESTONES.map((milestone, idx) => (
           <div
             key={idx}
-            className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white dark:bg-[#1D1D20] border border-black/10 dark:border-cv-dark/50 shadow-sm"
+            className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-[#001e1c] border border-[#FBFFFE]/10 shadow-sm"
           >
             <div>
-              <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-cv-orange mb-2">
+              <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#E6AF2E] mb-2">
                 {milestone.kicker}
               </div>
-              <h3 className="text-lg font-bold text-cv-dark dark:text-white mb-2 leading-snug">
+              <h3 className="text-lg font-bold text-[#FBFFFE] mb-2 leading-snug">
                 {milestone.title}
               </h3>
-              <div className="text-xs font-medium text-cv-dark/60 dark:text-cv-light/60 mb-4 font-mono">
+              <div className="text-xs font-medium text-[#FBFFFE]/60 mb-4 font-mono">
                 {milestone.company}
               </div>
-              <p className="text-sm text-cv-dark/70 dark:text-cv-light/70 leading-relaxed">
+              <p className="text-sm text-[#FBFFFE]/70 leading-relaxed">
                 {milestone.description}
               </p>
             </div>
@@ -78,7 +78,7 @@ export default function CareerMilestones() {
       <div className="text-center mt-10">
         <Link
           href="/professional-path"
-          className="inline-flex items-center space-x-2 text-sm font-semibold text-cv-orange hover:underline"
+          className="inline-flex items-center space-x-2 text-sm font-semibold text-[#E6AF2E] hover:underline"
         >
           <span>Explore Complete Professional Timeline (2012 &mdash; Present)</span>
           <span>&rarr;</span>

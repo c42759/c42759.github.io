@@ -41,9 +41,9 @@ export default function Gallery({ photos }) {
               className="break-inside-avoid mb-6 group cursor-pointer"
               onClick={() => openLightbox(index)}
             >
-              <div className="relative overflow-hidden rounded-2xl bg-[#1D1D20] border border-black/10 dark:border-cv-dark/50 group-hover:border-cv-orange/70 transition-all duration-300 shadow-sm hover:shadow-2xl hover:-translate-y-1">
+              <div className="relative overflow-hidden rounded-2xl bg-[#001e1c] border border-[#FBFFFE]/10 group-hover:border-[#E6AF2E]/70 transition-all duration-300 shadow-sm hover:shadow-2xl hover:-translate-y-1">
                 {/* Photo Container */}
-                <div className={`relative w-full ${aspectClass} overflow-hidden bg-storm-grey/20`}>
+                <div className={`relative w-full ${aspectClass} overflow-hidden bg-[#001514]/50`}>
                   <Image
                     src={photo.src}
                     alt={photo.title}
@@ -54,19 +54,19 @@ export default function Gallery({ photos }) {
                   />
 
                   {/* Gradient Scrim & Hover Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-cv-orange font-bold mb-1">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#001514]/90 via-[#001514]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#E6AF2E] font-bold mb-1">
                       {photo.location}
                     </span>
-                    <h3 className="text-sm font-bold text-white leading-tight mb-1">
+                    <h3 className="text-sm font-bold text-[#FBFFFE] leading-tight mb-1">
                       {photo.title}
                     </h3>
-                    <p className="text-xs text-cv-light/80 line-clamp-2">
+                    <p className="text-xs text-[#FBFFFE]/80 line-clamp-2">
                       {photo.description}
                     </p>
-                    <div className="mt-2 flex items-center justify-between text-[11px] text-storm-grey font-mono pt-2 border-t border-white/10">
+                    <div className="mt-2 flex items-center justify-between text-[11px] text-[#FBFFFE]/60 font-mono pt-2 border-t border-[#FBFFFE]/10">
                       <span>{photo.year}</span>
-                      <span className="text-cv-orange font-sans font-semibold group-hover:translate-x-0.5 transition-transform">
+                      <span className="text-[#E6AF2E] font-sans font-semibold group-hover:translate-x-0.5 transition-transform">
                         Enlarge &rarr;
                       </span>
                     </div>

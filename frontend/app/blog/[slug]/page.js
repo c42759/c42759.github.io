@@ -26,21 +26,21 @@ export default async function BlogPost({ params }) {
   }
 
   return (
-    <div className="min-h-screen bg-background text-foreground font-sans selection:bg-cv-orange selection:text-white pb-20">
+    <div className="min-h-screen bg-[#001514] text-[#FBFFFE] font-sans selection:bg-[#E6AF2E] selection:text-[#001514] pb-20">
       <main className="flex flex-col items-center pt-12 px-6">
-        <Link href="/blog/" className="self-start md:ml-auto md:mr-auto md:w-full md:max-w-4xl text-cv-orange flex items-center mb-10 hover:underline">
+        <Link href="/blog/" className="self-start md:ml-auto md:mr-auto md:w-full md:max-w-4xl text-[#E6AF2E] flex items-center mb-10 hover:underline">
           <svg className="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
           </svg>
           Back to Blog
         </Link>
 
-        <article className="w-full max-w-4xl mx-auto bg-white dark:bg-[#1D1D20] p-8 md:p-12 rounded-3xl shadow-sm border border-gray-200 dark:border-cv-dark/30">
+        <article className="w-full max-w-4xl mx-auto bg-[#001e1c] p-8 md:p-12 rounded-3xl shadow-sm border border-[#FBFFFE]/10">
           <header className="mb-8">
-            <h1 className="text-3xl md:text-5xl font-bold text-cv-dark dark:text-white mb-4 tracking-tight">
+            <h1 className="text-3xl md:text-5xl font-bold text-[#FBFFFE] mb-4 tracking-tight">
               {post.title}
             </h1>
-            <div className="flex items-center text-gray-500 dark:text-cv-light/60 font-medium mt-4">
+            <div className="flex items-center text-[#FBFFFE]/60 font-medium mt-4">
               <time>
                 {new Date(post.date).toLocaleDateString('en-US', {
                   year: 'numeric',
@@ -51,7 +51,7 @@ export default async function BlogPost({ params }) {
             </div>
           </header>
           
-          <div className="prose prose-lg dark:prose-invert max-w-none text-gray-700 dark:text-cv-light leading-relaxed">
+          <div className="prose prose-lg prose-invert max-w-none text-[#FBFFFE]/80 leading-relaxed">
             <MarkdownRenderer content={content} />
           </div>
         </article>

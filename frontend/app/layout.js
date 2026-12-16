@@ -30,28 +30,25 @@ export const metadata = {
   },
 };
 
-import { ThemeProvider } from "@/components/ThemeProvider";
 import StickyMenu from '@/components/StickyMenu';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import EditorialFooter from '@/components/EditorialFooter';
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <GoogleAnalytics />
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <div className="min-h-screen bg-background text-foreground font-sans selection:bg-cv-orange selection:text-white pb-10">
-            <main className="flex flex-col items-center w-full">
-              <StickyMenu />
-              {children}
-            </main>
+        <div className="min-h-screen bg-[#001514] text-[#FBFFFE] font-sans selection:bg-[#E6AF2E] selection:text-[#001514] pb-10">
+          <main className="flex flex-col items-center w-full">
+            <StickyMenu />
+            {children}
+          </main>
 
-            <EditorialFooter />
-          </div>
-        </ThemeProvider>
+          <EditorialFooter />
+        </div>
       </body>
     </html>
   );

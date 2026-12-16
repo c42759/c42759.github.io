@@ -2,7 +2,6 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import ThemeToggle from '@/components/ThemeToggle';
 
 const sections = [
   { id: 'home', href: '/', label: '', icon: true },
@@ -19,7 +18,7 @@ export default function StickyMenu() {
 
   return (
     <div className="sticky top-4 z-50 flex justify-center w-full px-4 mb-8 pointer-events-none transition-all duration-300">
-      <nav className="pointer-events-auto bg-white/80 dark:bg-[#1D1D20]/80 backdrop-blur-md border border-black/10 dark:border-cv-dark/50 shadow-lg rounded-full px-2 py-2 flex flex-wrap justify-center items-center gap-1 sm:gap-2">
+      <nav className="pointer-events-auto bg-[#001514]/85 backdrop-blur-md border border-[#FBFFFE]/15 shadow-lg rounded-full px-2 py-2 flex flex-wrap justify-center items-center gap-1 sm:gap-2">
         {sections.map((section) => {
           // If the pathname starts with the section's href, it is active
           // Note: for home ('/'), it should only be active if pathname is exactly '/'
@@ -32,24 +31,27 @@ export default function StickyMenu() {
               key={section.id}
               href={section.href}
               className={`
-                px-3 py-2 rounded-full text-sm font-medium transition-colors duration-300 flex items-center justify-center
-                ${isActive
-                  ? 'bg-cv-orange text-white'
-                  : 'text-gray-600 dark:text-cv-light hover:bg-gray-100 dark:hover:bg-white/10'
+                rounded-full text-sm font-medium transition-colors duration-300 flex items-center justify-center
+                ${section.icon
+                  ? 'w-9 h-9 p-0 bg-[#001514]'
+                  : `px-3 py-2 ${isActive
+                      ? 'bg-[#E6AF2E] text-[#001514] font-semibold'
+                      : 'text-[#FBFFFE] hover:bg-[#FBFFFE]/10'
+                    }`
                 }
               `}
             >
               {section.icon ? (
-                <svg className="w-5 h-5 mx-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" className="w-5 h-5" role="img" aria-label="Símbolo c42759.dev">
+                  <rect width="16" height="16" rx="3" fill="#001514"/>
+                  <path d="M2 9Q2 8 3 8H5L8.7 4.3Q9.1 3.9 9.8 3.9H11Q12 3.9 12 4.9V6.2Q12 7 11 7H10L6.5 10.5Q6 11 5.3 11H3Q2 11 2 10Z" fill="#FBFFFE"/>
+                  <path d="M10 10H11Q12 10 12 9V8.6Q12 8.25 12.5 8.25H13.4Q14 8.25 14 8.8V10.1Q14 13 11.1 13H9.8Q9 13 9 12.25V10.8Q9 10 10 10Z" fill="#E6AF2E"/>
                 </svg>
               ) : null}
-              <span className={section.icon ? "hidden sm:block" : ""}>{section.label}</span>
+              {section.label ? <span>{section.label}</span> : null}
             </Link>
           );
         })}
-        <div className="w-px h-6 bg-gray-300 dark:bg-cv-dark mx-1"></div>
-        <ThemeToggle />
       </nav>
     </div>
   );

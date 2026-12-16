@@ -8,18 +8,18 @@ export default function EditorialHero() {
         {/* Left Column: Headlines, Manifesto Teaser, CTAs & Metrics */}
         <div className="lg:col-span-7 flex flex-col text-left">
           {/* Kicker badge */}
-          <div className="inline-flex items-center space-x-2 w-fit px-3 py-1 rounded-full bg-cv-orange/10 border border-cv-orange/30 text-cv-orange text-xs font-mono font-semibold tracking-wide uppercase mb-6">
-            <span className="w-2 h-2 rounded-full bg-cv-orange animate-pulse"></span>
+          <div className="inline-flex items-center space-x-2 w-fit px-3 py-1 rounded-full bg-[#E6AF2E]/10 border border-[#E6AF2E]/30 text-[#E6AF2E] text-xs font-mono font-semibold tracking-wide uppercase mb-6">
+            <span className="w-2 h-2 rounded-full bg-[#E6AF2E] animate-pulse"></span>
             <span>SYSTEM ARCHITECTURE & LINUX INTERNALS</span>
           </div>
 
           {/* Main Statement Headline */}
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-cv-dark dark:text-white leading-[1.08] mb-6">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#FBFFFE] leading-[1.08] mb-6">
             Scalable systems aren&apos;t built by accident.
           </h1>
 
           {/* Subtitle / Narrative */}
-          <p className="text-lg sm:text-xl text-cv-dark/80 dark:text-cv-light/80 leading-relaxed mb-8 max-w-2xl">
+          <p className="text-lg sm:text-xl text-[#FBFFFE]/80 leading-relaxed mb-8 max-w-2xl">
             DevOps & Software Architect with 13+ years bridging distributed architectures, Linux kernel internals, automated CI/CD pipelines, and high-concurrency developer platforms.
           </p>
 
@@ -27,35 +27,35 @@ export default function EditorialHero() {
           <div className="flex flex-wrap items-center gap-4 mb-10">
             <Link
               href="/blog"
-              className="px-6 py-3.5 bg-cv-orange hover:bg-cv-orange/90 text-white font-semibold text-sm rounded-xl shadow-lg shadow-cv-orange/20 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
+              className="px-6 py-3.5 bg-[#E6AF2E] hover:bg-[#E6AF2E]/90 text-[#001514] font-semibold text-sm rounded-xl shadow-lg shadow-[#E6AF2E]/20 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
             >
               Explore Technical Guides &rarr;
             </Link>
             <Link
               href="/professional-path"
-              className="px-6 py-3.5 bg-white/80 dark:bg-[#1D1D20] hover:bg-gray-100 dark:hover:bg-storm-grey/20 text-cv-dark dark:text-cv-light border border-black/10 dark:border-cv-dark/60 font-semibold text-sm rounded-xl transition-all duration-300"
+              className="px-6 py-3.5 bg-[#001e1c] hover:bg-[#FBFFFE]/10 text-[#FBFFFE] border border-[#FBFFFE]/15 font-semibold text-sm rounded-xl transition-all duration-300"
             >
               View Architecture &amp; CV
             </Link>
           </div>
 
           {/* Social Proof / Metrics Bar (matches reference) */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-black/10 dark:border-cv-dark/50">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-[#FBFFFE]/10">
             <div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-cv-dark dark:text-white font-mono">13+</div>
-              <div className="text-xs text-cv-dark/60 dark:text-cv-light/60 mt-0.5">Years Experience</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#FBFFFE] font-mono">13+</div>
+              <div className="text-xs text-[#FBFFFE]/60 mt-0.5">Years Experience</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-cv-orange font-mono">16+</div>
-              <div className="text-xs text-cv-dark/60 dark:text-cv-light/60 mt-0.5">Linux Deep Dives</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#E6AF2E] font-mono">16+</div>
+              <div className="text-xs text-[#FBFFFE]/60 mt-0.5">Linux Deep Dives</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-cv-dark dark:text-white font-mono">25+</div>
-              <div className="text-xs text-cv-dark/60 dark:text-cv-light/60 mt-0.5">Open Repositories</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#FBFFFE] font-mono">25+</div>
+              <div className="text-xs text-[#FBFFFE]/60 mt-0.5">Open Repositories</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-cv-peach font-mono">+1,500h</div>
-              <div className="text-xs text-cv-dark/60 dark:text-cv-light/60 mt-0.5">Hardware Tested</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#E6AF2E] font-mono">+1,500h</div>
+              <div className="text-xs text-[#FBFFFE]/60 mt-0.5">Hardware Tested</div>
             </div>
           </div>
         </div>
@@ -63,10 +63,10 @@ export default function EditorialHero() {
         {/* Right Column: High-Impact Portrait Frame */}
         <div className="lg:col-span-5 flex flex-col items-center justify-center relative">
           {/* Ambient Lighting Glows */}
-          <div className="absolute -inset-4 bg-gradient-to-tr from-cv-orange/30 via-storm-grey/20 to-transparent rounded-3xl blur-2xl opacity-70"></div>
+          <div className="absolute -inset-4 bg-gradient-to-tr from-[#E6AF2E]/20 via-[#FBFFFE]/10 to-transparent rounded-3xl blur-2xl opacity-70"></div>
 
-          <div className="relative w-full max-w-sm rounded-3xl overflow-hidden border border-black/10 dark:border-cv-dark/60 bg-white/50 dark:bg-[#1D1D20]/80 shadow-2xl backdrop-blur-md p-3">
-            <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-b from-storm-grey/30 to-[#1D1D20]">
+          <div className="relative w-full max-w-sm rounded-3xl overflow-hidden border border-[#FBFFFE]/15 bg-[#001e1c]/80 shadow-2xl backdrop-blur-md p-3">
+            <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-b from-[#001e1c] to-[#001514]">
               <Image
                 src="/avatar.jpg"
                 alt="Carlos Quintinha"
@@ -74,15 +74,15 @@ export default function EditorialHero() {
                 className="object-cover object-top"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1D1D20] via-transparent to-transparent opacity-80"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-[#001514] via-transparent to-transparent opacity-80"></div>
 
               {/* Status pill inside image */}
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between bg-black/60 backdrop-blur-md border border-white/10 rounded-xl px-3 py-2 text-xs">
+              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between bg-[#001514]/80 backdrop-blur-md border border-[#FBFFFE]/15 rounded-xl px-3 py-2 text-xs">
                 <div className="flex items-center space-x-2">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                  <span className="text-white font-medium">Carlos Quintinha</span>
+                  <span className="text-[#FBFFFE] font-medium">Carlos Quintinha</span>
                 </div>
-                <span className="text-cv-light/70 font-mono text-[11px]">PT / EN</span>
+                <span className="text-[#FBFFFE]/70 font-mono text-[11px]">PT / EN</span>
               </div>
             </div>
 
@@ -105,7 +105,7 @@ function SocialItem({ href, label, icon: Icon }) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center space-x-1.5 px-3 py-1.5 text-xs text-cv-dark/80 dark:text-cv-light/80 hover:text-cv-orange dark:hover:text-cv-orange hover:bg-black/5 dark:hover:bg-white/5 rounded-lg transition-colors"
+      className="flex items-center space-x-1.5 px-3 py-1.5 text-xs text-[#FBFFFE]/80 hover:text-[#E6AF2E] hover:bg-[#FBFFFE]/10 rounded-lg transition-colors"
       aria-label={label}
     >
       <Icon className="w-4 h-4" />
